@@ -1,0 +1,4 @@
+[console_scripts]
+qimpact = qimpact:main
+qutest = qutest:main
+qutestify = qutestify:main
